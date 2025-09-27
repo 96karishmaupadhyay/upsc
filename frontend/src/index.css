@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+@theme{
+  --color-primary:#FFA725;
+  --color-secondary:#FFB84B;
+  --color-third:#6A9C89;
+  --color-fourth:#C1D8C3;
+  --font-qwicther:"Qwitcher Grypen, cursive"
+
+}
